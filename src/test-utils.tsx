@@ -1,4 +1,4 @@
-import '@testing-library/jest-dom';
+import '@testing-library/jest-dom/vitest';
 import { RMMantineProvider } from '@railmapgen/mantine-components';
 import type { Store } from '@reduxjs/toolkit';
 import { type RenderOptions, render } from '@testing-library/react';
