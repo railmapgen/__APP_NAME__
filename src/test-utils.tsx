@@ -1,12 +1,12 @@
 import '@testing-library/jest-dom';
-import { ReactElement, ReactNode } from 'react';
-import { render, RenderOptions } from '@testing-library/react';
-import { I18nextProvider } from 'react-i18next';
-import i18n from './i18n/config';
-import { Provider } from 'react-redux';
-import { Store } from '@reduxjs/toolkit';
-import { createStore } from './redux';
 import { RMMantineProvider } from '@railmapgen/mantine-components';
+import type { Store } from '@reduxjs/toolkit';
+import { type RenderOptions, render } from '@testing-library/react';
+import type { ReactElement, ReactNode } from 'react';
+import { I18nextProvider } from 'react-i18next';
+import { Provider } from 'react-redux';
+import i18n from './i18n/config';
+import { createStore } from './redux';
 
 export const createTestStore = createStore;
 

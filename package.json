@@ -21,8 +21,7 @@
         "react-router-dom": "^7.15.0"
     },
     "devDependencies": {
-        "@eslint/eslintrc": "^3.3.5",
-        "@eslint/js": "^9.39.4",
+        "@biomejs/biome": "2.6.12",
         "@testing-library/jest-dom": "^6.9.1",
         "@testing-library/react": "^16.3.2",
         "@testing-library/user-event": "^14.6.1",
@@ -32,16 +31,11 @@
         "@types/react-router-dom": "^5.3.3",
         "@vitejs/plugin-react": "^6.0.1",
         "@vitest/coverage-v8": "^4.1.5",
-        "eslint": "^9.39.4",
-        "eslint-plugin-prettier": "^5.5.5",
-        "eslint-plugin-react": "^7.37.5",
         "jsdom": "^29.1.1",
         "postcss": "^8.5.14",
         "postcss-preset-mantine": "^1.18.0",
         "postcss-simple-vars": "^7.0.1",
-        "prettier": "^3.8.3",
         "typescript": "^6.0.3",
-        "typescript-eslint": "^8.59.2",
         "vite": "^8.0.10",
         "vitest": "^4.1.5"
     },
@@ -49,8 +43,8 @@
         "dev": "vite --host",
         "build": "tsc && vite build",
         "test": "vitest run --coverage",
-        "lint": "eslint ./src",
-        "lint:fix": "eslint ./src --fix",
+        "lint": "biome check",
+        "lint:fix": "biome check --write",
         "preview": "vite preview"
     },
     "version": "3.0.5"

@@ -1,10 +1,10 @@
+import { Button, Text, TextInput } from '@mantine/core';
+import { RMMantineProvider, RMPage, RMPageBody, RMPageHeader, RMWindow } from '@railmapgen/mantine-components';
 import rmgRuntime from '@railmapgen/rmg-runtime';
-import WindowHeader from './window-header';
+import { useTranslation } from 'react-i18next';
 import { useRootDispatch, useRootSelector } from '../redux';
 import { bumpCounter } from '../redux/app/app-slice';
-import { useTranslation } from 'react-i18next';
-import { RMMantineProvider, RMPage, RMPageBody, RMPageHeader, RMWindow } from '@railmapgen/mantine-components';
-import { Button, Text, TextInput } from '@mantine/core';
+import WindowHeader from './window-header';
 
 export default function AppRoot() {
     const { t } = useTranslation();

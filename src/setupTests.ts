@@ -1,5 +1,5 @@
-import { setupTest } from '@railmapgen/mantine-components/utils';
 import crypto from 'node:crypto';
+import { setupTest } from '@railmapgen/mantine-components/utils';
 
 setupTest();
 const originalFetch = global.fetch;
